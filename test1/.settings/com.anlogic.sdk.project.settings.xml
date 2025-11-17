@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?><projectSettings>
+    <stringAttribute name="com.anlogic.sdk.project.settings.projectType" value="softcore"/>
+    <stringAttribute name="com.anlogic.sdk.project.settings.architecture" value="riscv"/>
+    <stringAttribute name="com.anlogic.sdk.project.settings.ideversion" value="2024.10"/>
+</projectSettings>

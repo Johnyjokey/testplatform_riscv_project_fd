@@ -1,0 +1,698 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+                              ./BSP/StdPeriphLib/src/anl_printf.o (__divsi3)
+c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+                              ./src/main.o (rand)
+c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+                              c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o) (_impure_ptr)
+
+Discarded input sections
+
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./src/main.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000      0x754 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000       0x22 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000       0x8e ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000       0x51 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000      0x103 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000       0x6a ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000      0x1df ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000       0x28 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x00000000       0x10 ./BSP/StdPeriphLib/src/anl_printf.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_string.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_string.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_string.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_string.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_string.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_string.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00000000      0x754 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00000000       0x22 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00000000       0x8e ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00000000       0x51 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00000000      0x103 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00000000       0x6a ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00000000      0x1df ./BSP/StdPeriphLib/src/anl_string.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000      0x754 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x22 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x19 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x34 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x34 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000      0x341 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x16 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x43 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x34 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x6a ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x10 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x52 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000      0x182 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000       0x28 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000      0x103 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00000000      0x1df ./BSP/StdPeriphLib/src/glue.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/interrupt.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/interrupt.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/interrupt.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/interrupt.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/interrupt.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/interrupt.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x00000000      0x754 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x00000000       0x22 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x00000000       0x8e ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x00000000       0x51 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x00000000      0x103 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x00000000       0x6a ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x00000000      0x1df ./BSP/StdPeriphLib/src/interrupt.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000      0x754 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000       0x22 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000       0x8e ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000       0x51 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000      0x103 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000       0x6a ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000      0x1df ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000       0x28 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00000000       0x10 ./BSP/StdPeriphLib/src/sd_spi.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000      0x754 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000       0x28 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000       0x22 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000       0x8e ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000       0x51 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000      0x103 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000       0x6a ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x00000000      0x1df ./BSP/StdPeriphLib/src/spi_flash.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/uart.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/uart.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/uart.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/uart.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/uart.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/uart.o
+ .group         0x00000000        0xc ./BSP/StdPeriphLib/src/uart.o
+ .debug_macro   0x00000000      0x754 ./BSP/StdPeriphLib/src/uart.o
+ .debug_macro   0x00000000       0x22 ./BSP/StdPeriphLib/src/uart.o
+ .debug_macro   0x00000000       0x8e ./BSP/StdPeriphLib/src/uart.o
+ .debug_macro   0x00000000       0x51 ./BSP/StdPeriphLib/src/uart.o
+ .debug_macro   0x00000000      0x103 ./BSP/StdPeriphLib/src/uart.o
+ .debug_macro   0x00000000       0x6a ./BSP/StdPeriphLib/src/uart.o
+ .debug_macro   0x00000000      0x1df ./BSP/StdPeriphLib/src/uart.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x80000000         0x00008000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+START GROUP
+LOAD ./src/main.o
+LOAD ./BSP/StdPeriphLib/src/anl_printf.o
+LOAD ./BSP/StdPeriphLib/src/anl_string.o
+LOAD ./BSP/StdPeriphLib/src/glue.o
+LOAD ./BSP/StdPeriphLib/src/interrupt.o
+LOAD ./BSP/StdPeriphLib/src/sd_spi.o
+LOAD ./BSP/StdPeriphLib/src/spi_flash.o
+LOAD ./BSP/StdPeriphLib/src/uart.o
+LOAD ./BSP/Core/crt.o
+LOAD c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a
+END GROUP
+LOAD c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a
+START GROUP
+LOAD c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a
+LOAD c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libgloss.a
+END GROUP
+LOAD c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a
+                0x00000800                        _stack_size = DEFINED (_stack_size)?_stack_size:0x800
+                0x00000000                        _heap_size = DEFINED (_heap_size)?_heap_size:0x0
+
+._vector        0x80000000      0x158
+ *crt.o(.start_jump)
+ .start_jump    0x80000000       0x10 ./BSP/Core/crt.o
+                0x80000000                crtStart
+ *crt.o(.text)
+ *fill*         0x80000010       0x10 
+ .text          0x80000020      0x138 ./BSP/Core/crt.o
+                0x80000020                trap_entry
+
+.memory         0x80000158     0x24ea
+ *(.text)
+ .text          0x80000158      0x198 ./src/main.o
+                0x80000158                Delay
+                0x80000170                TimerISP
+                0x800001c8                SoftISP
+                0x800001cc                UART1_ISP
+                0x80000220                GPIO_ISP
+                0x8000024c                ExternalISP
+ .text          0x800002f0      0x2e8 ./BSP/StdPeriphLib/src/anl_printf.o
+                0x800002f0                anl_putchar
+                0x80000308                anl_printf
+                0x80000590                anl_puts
+ .text          0x800005d8       0xbc ./BSP/StdPeriphLib/src/anl_string.o
+                0x800005d8                memcpy
+ .text          0x80000694      0x484 ./BSP/StdPeriphLib/src/glue.o
+                0x80000694                inbyte
+                0x800006b0                outbyte
+                0x800006cc                havebyte
+                0x800006e0                atexit
+                0x80000744                _read
+                0x80000794                _write
+                0x800007e8                _open
+                0x800007fc                _close
+                0x80000804                _sbrk
+                0x80000850                _isatty
+                0x80000858                _lseek
+                0x8000086c                _fstat
+                0x80000880                _getpid
+                0x80000888                _print
+                0x800008b8                _putnum
+                0x800009c8                _exit
+                0x80000af8                _kill
+ .text          0x80000b18      0x1fc ./BSP/StdPeriphLib/src/interrupt.o
+                0x80000b18                SoS_Handler
+                0x80000cc4                ExceptionHandler
+                0x80000cd0                irqCallback
+ .text          0x80000d14      0xc94 ./BSP/StdPeriphLib/src/sd_spi.o
+                0x80000ef4                SD_SPI_WriteByte
+                0x80000f0c                SD_SPI_ReadByte
+                0x80000f40                SD_Select
+                0x80000fd8                SD_DisSelect
+                0x80001014                SD_SendCmd
+                0x80001110                Sdcard_init
+                0x800015e0                SD_GetResponse
+                0x80001638                SdRecvData
+                0x80001790                SDReadSector
+                0x80001840                SD_SendBlock
+                0x800018f8                SDWriteSector
+ .text          0x800019a8      0xb20 ./BSP/StdPeriphLib/src/spi_flash.o
+                0x800019a8                flash_start_read
+                0x80001ad0                flash_end_read
+                0x80001af0                flash_op_read
+                0x80001b40                flash_read_jedec_id
+                0x80001bd4                winbond_flash_write_enable
+                0x80001c24                winbond_flash_get_scrs
+                0x80001ce8                winbond_flash_set_scrs
+                0x80001ddc                winbond_flash_64k_erase
+                0x80001f44                winbond_enter_32b_mode
+                0x80001fa0                winbond_exit_32b_mode
+                0x80001ffc                winbond_get_access_mode
+                0x8000208c                winbond_flash_reset
+                0x80002128                flash_sector_program
+                0x80002308                winbond_flash_wait_busy
+                0x80002388                flash_chk_empty
+                0x80002414                flash_verify
+ .text          0x800024c8       0xfc ./BSP/StdPeriphLib/src/uart.o
+                0x800024c8                uart_applyConfig
+                0x8000259c                uart_print
+ .text          0x800025c4       0x7e c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+                0x800025c4                __divsi3
+                0x800025cc                __udivsi3
+                0x800025cc                __hidden___udivsi3
+                0x800025f8                __umodsi3
+                0x8000261c                __modsi3
+ .text          0x80002642        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+ .text          0x80002642        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+                0x80002642                        end = .
+
+.text.startup   0x80002644      0x154
+ .text.startup  0x80002644      0x154 ./src/main.o
+                0x80002644                main
+
+.text.srand     0x80002798       0x12
+ .text.srand    0x80002798       0x12 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+                0x80002798                srand
+
+.text.rand      0x800027aa       0x4e
+ .text.rand     0x800027aa       0x4e c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+                0x800027aa                rand
+
+.rodata         0x800027f8      0x35d
+ *(.rdata)
+ *(.rodata .rodata.*)
+ .rodata.str1.4
+                0x800027f8      0x1e3 ./src/main.o
+ *fill*         0x800029db        0x1 
+ .rodata.str1.4
+                0x800029dc       0x11 ./BSP/StdPeriphLib/src/anl_printf.o
+ *fill*         0x800029ed        0x3 
+ .rodata.str1.4
+                0x800029f0       0x6f ./BSP/StdPeriphLib/src/glue.o
+                                 0x73 (size before relaxing)
+ *fill*         0x80002a5f        0x1 
+ .rodata.str1.4
+                0x80002a60       0xf5 ./BSP/StdPeriphLib/src/interrupt.o
+                                 0xf9 (size before relaxing)
+ *(.gnu.linkonce.r.*)
+
+.rela.dyn       0x80002b58        0x0
+ .rela.text     0x80002b58        0x0 ./src/main.o
+
+.ctors          0x80002b55        0x3
+                0x80002b58                        . = ALIGN (0x4)
+ *fill*         0x80002b55        0x3 
+                0x80002b58                        _ctors_start = .
+ *(.init_array*)
+ *(SORT_BY_NAME(.ctors.*))
+ *(.ctors)
+                0x80002b58                        . = ALIGN (0x4)
+                0x80002b58                        _ctors_end = .
+                [!provide]                        PROVIDE (END_OF_SW_IMAGE = .)
+
+.data           0x80002b58      0x474
+ *(.data .data.*)
+ .data          0x80002b58       0x3a ./src/main.o
+ .data          0x80002b92        0x0 ./BSP/StdPeriphLib/src/anl_printf.o
+ .data          0x80002b92        0x0 ./BSP/StdPeriphLib/src/anl_string.o
+ .data          0x80002b92        0x0 ./BSP/StdPeriphLib/src/glue.o
+ .data          0x80002b92        0x0 ./BSP/StdPeriphLib/src/interrupt.o
+ .data          0x80002b92        0x0 ./BSP/StdPeriphLib/src/sd_spi.o
+ .data          0x80002b92        0x0 ./BSP/StdPeriphLib/src/spi_flash.o
+ .data          0x80002b92        0x0 ./BSP/StdPeriphLib/src/uart.o
+ .data          0x80002b92        0x0 ./BSP/Core/crt.o
+ .data          0x80002b92        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+ .data          0x80002b92        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+ .data          0x80002b92        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+ *fill*         0x80002b92        0x6 
+ .data.impure_data
+                0x80002b98      0x428 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+ *(.gnu.linkonce.d.*)
+                0x80002fc0                        . = ALIGN (0x8)
+                0x800037c0                        PROVIDE (__global_pointer$ = (. + 0x800))
+ *(.sdata .sdata.*)
+ .sdata._impure_ptr
+                0x80002fc0        0x4 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+                0x80002fc0                _impure_ptr
+ *(.gnu.linkonce.s.*)
+                0x80002fc8                        . = ALIGN (0x8)
+ *fill*         0x80002fc4        0x4 
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+ .srodata._global_impure_ptr
+                0x80002fc8        0x4 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+                0x80002fc8                _global_impure_ptr
+
+.bss            0x80002fcc       0x50
+                0x80002fcc                        . = ALIGN (0x4)
+                0x80002fcc                        _bss_start = .
+ *(.sbss*)
+ .sbss          0x80002fcc        0x8 ./BSP/StdPeriphLib/src/glue.o
+                0x80002fd0                errno
+ .sbss          0x80002fd4        0x1 ./BSP/StdPeriphLib/src/sd_spi.o
+                0x80002fd4                SD_Type
+ .sbss          0x80002fd5        0x1 ./BSP/StdPeriphLib/src/spi_flash.o
+                0x80002fd5                is_32b_mode
+ *(.gnu.linkonce.sb.*)
+ *(.bss .bss.*)
+ .bss           0x80002fd6        0x0 ./src/main.o
+ .bss           0x80002fd6        0x0 ./BSP/StdPeriphLib/src/anl_printf.o
+ .bss           0x80002fd6        0x0 ./BSP/StdPeriphLib/src/anl_string.o
+ *fill*         0x80002fd6        0x2 
+ .bss           0x80002fd8       0x44 ./BSP/StdPeriphLib/src/glue.o
+                0x80002fd8                atexit_functions
+ .bss           0x8000301c        0x0 ./BSP/StdPeriphLib/src/interrupt.o
+ .bss           0x8000301c        0x0 ./BSP/StdPeriphLib/src/sd_spi.o
+ .bss           0x8000301c        0x0 ./BSP/StdPeriphLib/src/spi_flash.o
+ .bss           0x8000301c        0x0 ./BSP/StdPeriphLib/src/uart.o
+ .bss           0x8000301c        0x0 ./BSP/Core/crt.o
+ .bss           0x8000301c        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+ .bss           0x8000301c        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+ .bss           0x8000301c        0x0 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+ *(.gnu.linkonce.b.*)
+ *(COMMON)
+                0x8000301c                        . = ALIGN (0x4)
+                0x8000301c                        _bss_end = .
+
+.noinit         0x8000301c        0x0
+                0x8000301c                        . = ALIGN (0x4)
+ *(.noinit .noinit.*)
+                0x8000301c                        . = ALIGN (0x4)
+
+._user_heap     0x8000301c        0x4
+                0x80003020                        . = ALIGN (0x8)
+ *fill*         0x8000301c        0x4 
+                [!provide]                        PROVIDE (end = .)
+                [!provide]                        PROVIDE (_end = .)
+                0x80003020                        PROVIDE (_heap_start = .)
+                0x80003020                        . = (. + _heap_size)
+                0x80003020                        . = ALIGN (0x8)
+                0x80003020                        PROVIDE (_heap_end = .)
+
+.stack          0x80007800      0x800 load address 0x80003020
+                [!provide]                        PROVIDE (_stack_end = .)
+                0x00000800                        . = _stack_size
+ *fill*         0x80007800      0x800 
+                0x80008000                        PROVIDE (_stack_start = .)
+OUTPUT(rand.elf elf32-littleriscv)
+
+.debug_info     0x00000000     0x5139
+ .debug_info    0x00000000      0x9ac ./src/main.o
+ .debug_info    0x000009ac      0x69d ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_info    0x00001049       0xd5 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_info    0x0000111e      0xcd1 ./BSP/StdPeriphLib/src/glue.o
+ .debug_info    0x00001def      0x409 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_info    0x000021f8     0x19d2 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_info    0x00003bca     0x123b ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_info    0x00004e05      0x2b4 ./BSP/StdPeriphLib/src/uart.o
+ .debug_info    0x000050b9       0x23 ./BSP/Core/crt.o
+ .debug_info    0x000050dc       0x5d c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+
+.debug_abbrev   0x00000000     0x129c
+ .debug_abbrev  0x00000000      0x311 ./src/main.o
+ .debug_abbrev  0x00000311      0x218 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_abbrev  0x00000529       0x9c ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_abbrev  0x000005c5      0x380 ./BSP/StdPeriphLib/src/glue.o
+ .debug_abbrev  0x00000945      0x18e ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_abbrev  0x00000ad3      0x350 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_abbrev  0x00000e23      0x2d6 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_abbrev  0x000010f9      0x169 ./BSP/StdPeriphLib/src/uart.o
+ .debug_abbrev  0x00001262       0x12 ./BSP/Core/crt.o
+ .debug_abbrev  0x00001274       0x28 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+
+.debug_loclists
+                0x00000000     0x201c
+ .debug_loclists
+                0x00000000      0x27c ./src/main.o
+ .debug_loclists
+                0x0000027c      0x22c ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_loclists
+                0x000004a8       0xf4 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_loclists
+                0x0000059c      0x5f8 ./BSP/StdPeriphLib/src/glue.o
+ .debug_loclists
+                0x00000b94      0x1e5 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_loclists
+                0x00000d79      0xa6a ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_loclists
+                0x000017e3      0x7d8 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_loclists
+                0x00001fbb       0x61 ./BSP/StdPeriphLib/src/uart.o
+
+.debug_aranges  0x00000000      0x150
+ .debug_aranges
+                0x00000000       0x28 ./src/main.o
+ .debug_aranges
+                0x00000028       0x20 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_aranges
+                0x00000048       0x20 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_aranges
+                0x00000068       0x20 ./BSP/StdPeriphLib/src/glue.o
+ .debug_aranges
+                0x00000088       0x20 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_aranges
+                0x000000a8       0x20 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_aranges
+                0x000000c8       0x20 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_aranges
+                0x000000e8       0x20 ./BSP/StdPeriphLib/src/uart.o
+ .debug_aranges
+                0x00000108       0x28 ./BSP/Core/crt.o
+ .debug_aranges
+                0x00000130       0x20 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+
+.debug_rnglists
+                0x00000000      0xb48
+ .debug_rnglists
+                0x00000000      0x10b ./src/main.o
+ .debug_rnglists
+                0x0000010b      0x1c7 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_rnglists
+                0x000002d2      0x215 ./BSP/StdPeriphLib/src/glue.o
+ .debug_rnglists
+                0x000004e7       0x1f ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_rnglists
+                0x00000506      0x3f7 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_rnglists
+                0x000008fd      0x231 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_rnglists
+                0x00000b2e       0x1a ./BSP/Core/crt.o
+
+.debug_macro    0x00000000     0x2555
+ .debug_macro   0x00000000      0x18b ./src/main.o
+ .debug_macro   0x0000018b      0x754 ./src/main.o
+ .debug_macro   0x000008df       0x28 ./src/main.o
+ .debug_macro   0x00000907       0x22 ./src/main.o
+ .debug_macro   0x00000929       0x8e ./src/main.o
+ .debug_macro   0x000009b7       0x51 ./src/main.o
+ .debug_macro   0x00000a08      0x103 ./src/main.o
+ .debug_macro   0x00000b0b       0x6a ./src/main.o
+ .debug_macro   0x00000b75      0x1df ./src/main.o
+ .debug_macro   0x00000d54       0x10 ./src/main.o
+ .debug_macro   0x00000d64       0x16 ./src/main.o
+ .debug_macro   0x00000d7a       0x19 ./src/main.o
+ .debug_macro   0x00000d93       0x58 ./src/main.o
+ .debug_macro   0x00000deb       0x34 ./src/main.o
+ .debug_macro   0x00000e1f       0x34 ./src/main.o
+ .debug_macro   0x00000e53       0x16 ./src/main.o
+ .debug_macro   0x00000e69      0x11c ./src/main.o
+ .debug_macro   0x00000f85       0x94 ./src/main.o
+ .debug_macro   0x00001019       0x16 ./src/main.o
+ .debug_macro   0x0000102f       0x43 ./src/main.o
+ .debug_macro   0x00001072       0x34 ./src/main.o
+ .debug_macro   0x000010a6       0x10 ./src/main.o
+ .debug_macro   0x000010b6       0x52 ./src/main.o
+ .debug_macro   0x00001108      0x182 ./src/main.o
+ .debug_macro   0x0000128a      0x341 ./src/main.o
+ .debug_macro   0x000015cb       0x16 ./src/main.o
+ .debug_macro   0x000015e1       0x29 ./src/main.o
+ .debug_macro   0x0000160a       0x22 ./src/main.o
+ .debug_macro   0x0000162c       0x88 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x000016b4       0x58 ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_macro   0x0000170c       0x6d ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_macro   0x00001779      0x1f6 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x0000196f       0x52 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x000019c1       0x94 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001a55       0x57 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001aac      0x189 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001c35       0x10 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001c45       0x1c ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001c61       0x52 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001cb3       0x22 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001cd5       0x10 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001ce5       0x52 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001d37       0xd5 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001e0c       0x1c ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001e28       0x3d ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001e65       0x10 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001e75       0x35 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001eaa       0x10 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001eba       0x10 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001eca       0x35 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x00001eff      0x12c ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x0000202b       0x10 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x0000203b      0x241 ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x0000227c       0x5e ./BSP/StdPeriphLib/src/glue.o
+ .debug_macro   0x000022da       0x63 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_macro   0x0000233d       0x8e ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x000023cb       0x8e ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_macro   0x00002459       0x7f ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x000024d8       0x10 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_macro   0x000024e8       0x6d ./BSP/StdPeriphLib/src/uart.o
+
+.debug_line     0x00000000     0x6ffe
+ .debug_line    0x00000000      0x944 ./src/main.o
+ .debug_line    0x00000944      0x78a ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_line    0x000010ce      0x1bd ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_line    0x0000128b      0xf6f ./BSP/StdPeriphLib/src/glue.o
+ .debug_line    0x000021fa      0x3f8 ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_line    0x000025f2     0x2487 ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_line    0x00004a79     0x1fdf ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_line    0x00006a58      0x269 ./BSP/StdPeriphLib/src/uart.o
+ .debug_line    0x00006cc1      0x1ea ./BSP/Core/crt.o
+ .debug_line    0x00006eab      0x153 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+
+.debug_str      0x00000000     0x8005
+ .debug_str     0x00000000     0x62be ./src/main.o
+                               0x64d5 (size before relaxing)
+ .debug_str     0x000062be      0x17b ./BSP/StdPeriphLib/src/anl_printf.o
+                               0x3732 (size before relaxing)
+ .debug_str     0x00006439       0x1b ./BSP/StdPeriphLib/src/anl_string.o
+                               0x3466 (size before relaxing)
+ .debug_str     0x00006454     0x15dc ./BSP/StdPeriphLib/src/glue.o
+                               0x7675 (size before relaxing)
+ .debug_str     0x00007a30       0x55 ./BSP/StdPeriphLib/src/interrupt.o
+                               0x34f3 (size before relaxing)
+ .debug_str     0x00007a85      0x2c8 ./BSP/StdPeriphLib/src/sd_spi.o
+                               0x3817 (size before relaxing)
+ .debug_str     0x00007d4d      0x1ae ./BSP/StdPeriphLib/src/spi_flash.o
+                               0x3731 (size before relaxing)
+ .debug_str     0x00007efb       0x16 ./BSP/StdPeriphLib/src/uart.o
+                               0x35ba (size before relaxing)
+ .debug_str     0x00007f11       0x5c ./BSP/Core/crt.o
+ .debug_str     0x00007f6d       0x98 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+                                 0xc2 (size before relaxing)
+
+.debug_line_str
+                0x00000000      0x4fd
+ .debug_line_str
+                0x00000000      0x2d0 ./src/main.o
+                                0x347 (size before relaxing)
+ .debug_line_str
+                0x000002d0       0x46 ./BSP/StdPeriphLib/src/anl_printf.o
+                                0x2f9 (size before relaxing)
+ .debug_line_str
+                0x00000316       0x32 ./BSP/StdPeriphLib/src/anl_string.o
+                                0x2e2 (size before relaxing)
+ .debug_line_str
+                0x00000348       0x8b ./BSP/StdPeriphLib/src/glue.o
+                                0x3cc (size before relaxing)
+ .debug_line_str
+                0x000003d3       0x24 ./BSP/StdPeriphLib/src/interrupt.o
+                                0x283 (size before relaxing)
+ .debug_line_str
+                0x000003f7       0x2a ./BSP/StdPeriphLib/src/sd_spi.o
+                                0x2ec (size before relaxing)
+ .debug_line_str
+                0x00000421       0x30 ./BSP/StdPeriphLib/src/spi_flash.o
+                                0x2eb (size before relaxing)
+ .debug_line_str
+                0x00000451       0x1f ./BSP/StdPeriphLib/src/uart.o
+                                0x2ca (size before relaxing)
+ .debug_line_str
+                0x00000470       0x12 ./BSP/Core/crt.o
+                                 0x4e (size before relaxing)
+ .debug_line_str
+                0x00000482       0x7b c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+
+.comment        0x00000000       0x1b
+ .comment       0x00000000       0x1b ./src/main.o
+                                 0x1c (size before relaxing)
+ .comment       0x0000001b       0x1c ./BSP/StdPeriphLib/src/anl_printf.o
+ .comment       0x0000001b       0x1c ./BSP/StdPeriphLib/src/anl_string.o
+ .comment       0x0000001b       0x1c ./BSP/StdPeriphLib/src/glue.o
+ .comment       0x0000001b       0x1c ./BSP/StdPeriphLib/src/interrupt.o
+ .comment       0x0000001b       0x1c ./BSP/StdPeriphLib/src/sd_spi.o
+ .comment       0x0000001b       0x1c ./BSP/StdPeriphLib/src/spi_flash.o
+ .comment       0x0000001b       0x1c ./BSP/StdPeriphLib/src/uart.o
+ .comment       0x0000001b       0x1c c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+ .comment       0x0000001b       0x1c c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+
+.riscv.attributes
+                0x00000000       0x48
+ .riscv.attributes
+                0x00000000       0x31 ./src/main.o
+ .riscv.attributes
+                0x00000031       0x31 ./BSP/StdPeriphLib/src/anl_printf.o
+ .riscv.attributes
+                0x00000062       0x31 ./BSP/StdPeriphLib/src/anl_string.o
+ .riscv.attributes
+                0x00000093       0x31 ./BSP/StdPeriphLib/src/glue.o
+ .riscv.attributes
+                0x000000c4       0x35 ./BSP/StdPeriphLib/src/interrupt.o
+ .riscv.attributes
+                0x000000f9       0x31 ./BSP/StdPeriphLib/src/sd_spi.o
+ .riscv.attributes
+                0x0000012a       0x31 ./BSP/StdPeriphLib/src/spi_flash.o
+ .riscv.attributes
+                0x0000015b       0x31 ./BSP/StdPeriphLib/src/uart.o
+ .riscv.attributes
+                0x0000018c       0x33 ./BSP/Core/crt.o
+ .riscv.attributes
+                0x000001bf       0x36 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0\libgcc.a(div.o)
+ .riscv.attributes
+                0x000001f5       0x38 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-rand.o)
+ .riscv.attributes
+                0x0000022d       0x38 c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/lib\libc.a(lib_a-impure.o)
+
+.debug_frame    0x00000000      0x5a8
+ .debug_frame   0x00000000       0xac ./src/main.o
+ .debug_frame   0x000000ac       0x7c ./BSP/StdPeriphLib/src/anl_printf.o
+ .debug_frame   0x00000128       0x20 ./BSP/StdPeriphLib/src/anl_string.o
+ .debug_frame   0x00000148      0x144 ./BSP/StdPeriphLib/src/glue.o
+ .debug_frame   0x0000028c       0x6c ./BSP/StdPeriphLib/src/interrupt.o
+ .debug_frame   0x000002f8      0x12c ./BSP/StdPeriphLib/src/sd_spi.o
+ .debug_frame   0x00000424      0x154 ./BSP/StdPeriphLib/src/spi_flash.o
+ .debug_frame   0x00000578       0x30 ./BSP/StdPeriphLib/src/uart.o

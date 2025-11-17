@@ -1,0 +1,242 @@
+#include "../include/spi_testcases.h"
+#include "gpio.h"
+
+/**
+ * @brief 整合版SPI读写测试：随机地址+随机半字数（1~最大可能），不回环，写后立即校验
+ * @param test_round：总测试轮次（每轮包含一次“随机半字数读写”）
+ * @return 所有测试的总错误次数（单个半字读写不匹配即计数+1）
+ */
+uint32_t case01_spi_unified_rw_test(uint32_t test_round)
+{
+    uint32_t total_err = 10;               // 总错误计数器
+    uint8_t read_buf[6] = {0};            // reg_write返回的6字节读取缓冲区
+    uint16_t* write_data = NULL;          // 动态存储本轮要写入的半字数据
+    uint16_t read_data;                   // 解析出的读回半字数据
+    uint8_t curr_addr;                    // 当前读写地址
+    uint32_t hw_count;                    // 本轮要写入的半字数量（随机生成）
+    uint32_t max_possible_hw;             // 本轮最大允许的半字数量（避免地址超界）
+
+
+    for (uint32_t round = 0; round < test_round; round++)
+    {
+        // 1. 随机生成初始地址（0x07~0x0D）
+        curr_addr = RW_ADDR_START + (rand() % RW_ADDR_TOTAL);
+
+        // 2. 计算本轮最大允许的半字数量（不回环，不超0x0D）
+        // 公式：最大半字数 = 0x0D - 当前地址 + 1（当前地址到0x0D的地址总数）
+        max_possible_hw = RW_ADDR_END - curr_addr + 1;
+
+        // 3. 随机生成本轮半字数量（1 ~ 最大允许值）
+        hw_count = 1 + (rand() % max_possible_hw);  // 至少1个半字
+
+        // 4. 动态分配缓冲区存储随机半字数据（或用静态数组，需确保足够大）
+        write_data = (uint16_t*)malloc(hw_count * sizeof(uint16_t));
+        if (write_data == NULL)
+        {
+        	total_err++;
+            // 内存分配失败，可根据需要处理（如返回错误）
+            continue;
+        }
+
+        // 5. 生成hw_count个随机16位数据（0x0000~0xFFFF）
+        for (uint32_t i = 0; i < hw_count; i++)
+        {
+            write_data[i] = (uint16_t)rand();
+        }
+
+        // 6. 循环写入并校验每个半字
+        for (uint32_t i = 0; i < hw_count; i++)
+        {
+            // 写入当前半字到curr_addr，并通过reg_write读回数据到read_buf
+            reg_write(curr_addr, write_data[i], read_buf);
+
+            // 解析读回数据（假设第3、4字节为16位数据，根据实际字节序调整）
+            // 若字节序相反，改为：(read_buf[3] << 8) | read_buf[2]
+            read_data = (uint16_t)((read_buf[2] << 8) | read_buf[3]);
+
+            // 校验：写入值与读回值不匹配则错误计数+1
+            if (read_data != write_data[i])
+            {
+                total_err++;
+                // 可选：打印错误详情（地址、写入值、读回值）
+                // printf("Err: Addr=0x%02X, Write=0x%04X, Read=0x%04X\n",
+                //        curr_addr, write_data[i], read_data);
+            }
+
+            // 地址+1（不回环，因hw_count已确保不会超过0x0D）
+            curr_addr++;
+        }
+
+        // 释放动态分配的缓冲区
+        free(write_data);
+        write_data = NULL;
+    }
+
+    return total_err;
+}
+
+
+/**
+ * @brief SPI读写测试函数：对0x07-0x0D地址进行指定次数的随机读写校验
+ * @param test_count：测试总次数（需>=1）
+ * @return 测试失败次数（0表示全部成功）
+ */
+uint32_t case02_spi_rw1halfword_test(uint32_t test_count)
+{
+    uint32_t fail_count = 0;       // 失败计数器
+    uint8_t getdata[6] = {0};      // 读取数据缓冲区（配合reg_write的读回功能）
+    uint8_t addr;                  // 随机选择的寄存器地址
+    uint16_t w_data;               // 要写入的16位随机数据
+    uint16_t r_data;               // 读取到的16位数据
+
+
+    // 循环执行指定次数的测试
+    for (uint32_t i = 0; i < test_count; i++)
+    {
+        // 1. 随机选择可读写地址（0x07-0x0D）
+        // 生成0~6的随机数，映射到0x07~0x0D
+        addr = RW_ADDR_START + (rand() % RW_ADDR_TOTAL);
+
+
+        // 2. 生成16位随机数据（0x0000~0xFFFF）
+        w_data = (uint16_t)rand();  // 低16位作为随机数据
+
+
+        // 3. 写入数据并立即读取（通过reg_write函数完成写+读操作）
+        // reg_write会向addr写入w_data，并将读回的数据存入getdata
+        reg_write(addr, w_data, getdata);
+
+
+        // 4. 解析读取到的数据（关键：需根据实际SPI协议调整数据位置）
+        // getdata中有效数据为第2、3字节（高8位+低8位），需根据下位机响应格式修改
+        r_data = (uint16_t)((getdata[2] << 8) | getdata[3]);
+
+
+        // 5. 校验写入值与读取值是否一致
+        if (r_data != w_data)
+        {
+            fail_count++;  // 不一致则失败计数+1
+            // 可在此处添加调试信息（如打印错误地址、写入值、读取值）
+            // 例：printf("Fail: addr=0x%02X, w=0x%04X, r=0x%04X\n", addr, w_data, r_data);
+        }
+
+
+        // 可选：添加短延时，避免SPI通信过于频繁（根据硬件需求调整）
+         Delay(1000);  // 假设Delay函数可实现微秒级延时
+    }
+
+    return fail_count;  // 返回总失败次数
+}
+
+
+/**
+ * @brief 按顺序写入特定数据并校验：0x07→0x0107，0x08→0x0208...0x0D→0x070D
+ * @param test_count：测试轮次（每轮按顺序写一遍所有地址）
+ * @return 总错误次数（读写不一致的次数）
+ */
+uint32_t case03_spi_seq_write_test(uint32_t test_count)
+{
+    uint32_t total_fail = 0;       // 总错误计数器
+    uint8_t getdata[6] = {0};      // 读回数据缓冲区（reg_write的输出参数）
+    uint8_t addr;                  // 当前操作的地址（0x07~0x0D）
+    uint16_t w_data;               // 待写入的16位数据
+    uint16_t r_data;               // 读回的16位数据
+
+
+    // 循环执行指定轮次测试（每轮按顺序写所有地址）
+    for (uint32_t round = 0; round < test_count; round++)
+    {
+        // 按顺序遍历0x07~0x0D的每个地址（共7个）
+//        for (uint8_t i = 0; i < RW_ADDR_TOTAL; i++)
+        // 按顺序遍历0x07~0x09的地址，先不包括0x0A~0x0D
+        for (uint8_t i = 0; i < RW_ADDR_TOTAL; i++)
+        {
+            // 1. 计算当前地址（0x07→0x08→...→0x0D）
+            addr = RW_ADDR_START + i;  // i=0→0x07，i=1→0x08...i=6→0x0D
+
+
+            // 2. 生成对应的数据：高8位为序号（1~7），低8位为地址值
+            // 例：i=0→序号1→0x01 << 8 | 0x07 = 0x0107；i=6→序号7→0x07 <<8 |0x0D=0x070D
+            w_data = ((uint16_t)(i + 1) << 8) | addr;
+
+
+            // 3. 写入数据并立即读回（通过reg_write完成写+读）
+            reg_write(addr, w_data, getdata);
+
+
+            // 4. 解析读回的数据（假设有效数据在getdata[2]和getdata[3]，按实际协议调整）
+            r_data = (uint16_t)((getdata[2] << 8) | getdata[3]);
+
+            // 5. 校验：读回值与写入值不一致则错误计数+1
+            if (r_data != w_data)
+            {
+                total_fail++;
+                // 可选：打印错误详情（地址、写入值、读回值）
+                // printf("Round%d Err: Addr=0x%02X, Write=0x%04X, Read=0x%04X\n",
+                //        round+1, addr, w_data, r_data);
+            }
+
+            // 可选：添加延时，避免SPI通信过于频繁
+            // Delay(1000);
+        }
+    }
+
+    return total_fail;  // 返回所有轮次的总错误次数
+}
+
+///**
+// * @brief 按顺序写入特定数据并校验：0x07→0x0107，0x08→0x0208...0x0D→0x070D
+// * @param test_count：测试轮次（每轮按顺序写一遍所有地址）
+// * @return 总错误次数（读写不一致的次数）
+// */
+//uint32_t case03_spi_seq_write_test(uint32_t test_count)
+//{
+//    uint32_t total_fail = 0;       // 总错误计数器
+//    uint8_t getdata[6] = {0};      // 读回数据缓冲区（reg_write的输出参数）
+//    uint8_t addr;                  // 当前操作的地址（0x07~0x0D）
+//    uint16_t w_data;               // 待写入的16位数据
+//    uint16_t r_data;               // 读回的16位数据
+//
+//
+//    // 循环执行指定轮次测试（每轮按顺序写所有地址）
+//    for (uint32_t round = 0; round < test_count; round++)
+//    {
+//        // 按顺序遍历0x07~0x0D的每个地址（共7个）
+//        for (uint8_t i = 0; i < RW_ADDR_TOTAL; i++)
+//        {
+//            // 1. 计算当前地址（0x07→0x08→...→0x0D）
+//            addr = RW_ADDR_START + i;  // i=0→0x07，i=1→0x08...i=6→0x0D
+//
+//
+//            // 2. 生成对应的数据：高8位为序号（1~7），低8位为地址值
+//            // 例：i=0→序号1→0x01 << 8 | 0x07 = 0x0107；i=6→序号7→0x07 <<8 |0x0D=0x070D
+//            w_data = ((uint16_t)(i + 1) << 8) | addr;
+//
+//
+//            // 3. 写入数据并立即读回（通过reg_write完成写+读）
+//            reg_write(addr, w_data, getdata);
+//
+//
+//            // 4. 解析读回的数据（假设有效数据在getdata[2]和getdata[3]，按实际协议调整）
+//            r_data = (uint16_t)((getdata[2] << 8) | getdata[3]);
+//
+//
+//            // 5. 校验：读回值与写入值不一致则错误计数+1
+//            //if (r_data != w_data)
+//            // 测试：若没有成功写入spi的寄存器，那么读取到的是0，或者是没有正确读取数据
+//            if(r_data == (uint16_t)0)
+//            {
+//                total_fail++;
+//                // 可选：打印错误详情（地址、写入值、读回值）
+//                // printf("Round%d Err: Addr=0x%02X, Write=0x%04X, Read=0x%04X\n",
+//                //        round+1, addr, w_data, r_data);
+//            }
+//
+//
+//            // 可选：添加延时，避免SPI通信过于频繁
+//            // Delay(1000);
+//        }
+//    }
+//
+//    return total_fail;  // 返回所有轮次的总错误次数
+//}

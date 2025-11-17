@@ -1,0 +1,213 @@
+#include "core.h"
+#define USE_MTIME
+#include "uart.h"
+#include "gpio.h"
+#include "anl_printf.h"
+#include "interrupt.h"
+#ifdef USE_MTIME
+	#include "mtime.h"
+#else
+	#include "systick.h"
+#endif
+static char sys_banner[] = {"- Anlogic eMCU buildtime [" __TIME__" " __DATE__ "] " "rev 1.0\r\n"};
+//THIS DEMO IS FOR SYSTICK SYSTEM
+#define SYS_FREQ 75000000
+#define UART_BAUD 115200
+#define GPIO_INTSRC 0x04
+#define UART1_INTSRC 0x01
+#define TIM_TRIG_FREQ 1 // 1 trig per second
+
+void Delay(int cycle)
+{
+    int i;
+    for (i=0;i<cycle;i++)
+        asm volatile(
+            "add x0, x0, x0"
+        );
+}
+
+uint8_t spi_s_r()//slave mode revise
+{
+	uint8_t data;
+	int i;
+	 if((GPIO_A->INPUT&0b0000000000010000)==0)//pa4:cs片选
+	        	{
+
+
+
+	        	for(i=0;i<8;i++)
+	        	{
+	        		while((GPIO_A->INPUT&0b0000000000100000)==0);//sclk
+	        		if((GPIO_A->INPUT&0b0000000001000000)>=1)//mosi
+	        		{
+	        			data=(data<<1)+1;
+
+
+	        		 }
+	        		else
+	        		{
+	        		    data=(data<<1);
+
+	        		}
+
+	        		//GPIO_A->OUTPUT=data[0];
+
+
+
+
+	        	}
+	        	GPIO_A->OUTPUT=data;
+	        	}
+
+	return data;
+}
+
+void spi_s_s(uint8_t data) //slave mode send
+{
+	int i;
+	if((GPIO_A->INPUT&0b0000000000010000)==0)//pa4:cs片选
+	{
+		GPIO_A->OUTPUT=data;
+
+		for(i=1;i<8;i++)
+		{
+			while((GPIO_A->INPUT&0b0000000000100000)==0);//sclk
+			while((GPIO_A->INPUT&0b0000000000100000)==1);//sclk
+			GPIO_A->OUTPUT=data>>i;
+			i=i;
+
+
+		}
+	}
+
+}
+
+
+
+int main()
+{
+    int i=0;
+    uint8_t data;
+    uint64_t mtime_calc;
+    Uart_Config UART1_Cfg;
+    UART1_Cfg.BaudDivider=(SYS_FREQ/UART_BAUD);
+    UART1_Cfg.IntEnable=True;
+    UART1_Cfg.Event_ParityCheckFail=False;
+    UART1_Cfg.Event_RxFifoHalfFull=False;
+    UART1_Cfg.Event_TxFifoHalfEmpty=False;
+	UART1_Cfg.Event_RxBufValid=True;
+	UART1_Cfg.Event_TxBufEmpty=False;
+	UART1_Cfg.RxFifoEnable=False;
+	UART1_Cfg.TxFifoEnable=True;
+	UART1_Cfg.Parity=NONE;
+	UART1_Cfg.Stop=ONE;
+	uart_applyConfig(UART,&UART1_Cfg);
+	/*
+    anl_printf("---------------------------------------------------------------- \r\n");
+    anl_printf("- SoftCore Demo     : RISCV(Freq.60MHz 32kB RAM. Full Feature) - \r\n");
+    anl_printf("- Hardware Platform : EG4S20BG256     SparkRoad EVK            - \r\n");
+    anl_printf("- TD Ver.           : TD 5.0.3(24039)                          - \r\n");
+    anl_printf("- OS+Build+Debug    : Windows, OpenOCD + Riscv-none-embed.     - \r\n");
+    anl_printf("- Test Case         : UART Interrupt Demo                      - \r\n");
+    anl_printf(sys_banner);
+    anl_printf("---------------------------------------------------------------- \r\n");
+    */
+#ifdef USE_MTIME
+	mtime_calc=GetMTimeCnt()+(SYS_FREQ/TIM_TRIG_FREQ);
+    SetMTimeCmp(mtime_calc);
+#else
+    SetSystickCfg((SYS_FREQ/TIM_TRIG_FREQ),True);
+    ClrSystickInt();
+#endif
+
+    SetIntMask(UART1_INTSRC | GPIO_INTSRC);
+    uart_ClrEvent(UART,0xFF);//清除全部UART中断
+    ClrIntEvent(0xFFFFFFFF);//Clear all interrupt
+    GPIO_A->OUTPUT_ENABLE=0x0000000F;
+    GPIO_A->GPIO_INTMASK=0xFFFFFFFF; //allow all GPIO send interrupt 
+    GPIO_A->OUTPUT=0b0000000000001111;
+    data=0;
+    while (1)
+    {
+
+        data=spi_s_r();
+    	//spi_s_s(0b00000111);
+        spi_s_s(data);
+
+
+
+
+
+
+
+        	GPIO_A->OUTPUT=0b0000000000000000;
+
+
+
+
+
+
+
+
+
+
+    }
+
+}
+
+void TimerISP()
+{
+#ifdef USE_MTIME
+	uint64_t mtime_calc;
+    mtime_calc=GetMTimeCnt()+(SYS_FREQ/TIM_TRIG_FREQ);
+    SetMTimeCmp(mtime_calc);
+#else
+    ClrSystickInt();
+#endif
+	GPIO_A->OUTPUT = ~(GPIO_A->OUTPUT);
+    anl_printf("Hello Tick!\r\n");
+    return;
+}
+
+void SoftISP()
+{
+
+}
+void UART1_ISP()
+{
+	char recv_value;
+    while(uart_GetEvent(UART,UartRxVld))
+    {
+        uart_write(UART,uart_read(UART));
+    }
+    uart_ClrEvent(UART,UartRxBufFull | UartRxBufHfFull);
+    ClrIntEvent(UART1_INTSRC);
+}
+
+void GPIO_ISP()
+{
+	GPIO_A->OUTPUT=0;
+    anl_printf("Hello Click!\r\n");
+    ClrIntEvent(GPIO_INTSRC);
+}
+void ExternalISP()
+{
+    uint32_t temp;
+    temp=GetIntEvent();
+    if(temp&UART1_INTSRC)
+        UART1_ISP();
+    if(temp&GPIO_INTSRC)
+        GPIO_ISP();
+    else
+    {
+        anl_printf("UNKNOWN INT SRC! SRC= 0x%x",temp);
+        while(1);
+    }
+}
+
+
+// void ExceptionHandler(uint32_t MCAUSE)
+// {
+//     anl_printf("R.I.P.! MCAUSE = 0x%x",MCAUSE);
+//     while(1);
+// }

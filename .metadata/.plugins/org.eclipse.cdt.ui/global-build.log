@@ -1,0 +1,28 @@
+15:48:47 **** Incremental Build of configuration Debug for project test1 ****
+make all 
+Building file: ../BSP/StdPeriphLib/src/gpio.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O3  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test1\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test1\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/gpio.d" -MT"BSP/StdPeriphLib/src/gpio.o" -c -o "BSP/StdPeriphLib/src/gpio.o" "../BSP/StdPeriphLib/src/gpio.c"
+Finished building: ../BSP/StdPeriphLib/src/gpio.c
+ 
+Building target: test1.elf
+Invoking: GNU RISC-V Cross C Linker
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O3  -g3 -T "C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test1\BSP\Core\linker_ahbtcm.ld" -nostartfiles -Wl,-Map,"test1.map" -ffreestanding -mcmodel=medany -Wl,--start-group  ./test_case/src/spi_testcases.o  ./src/main.o  ./BSP/StdPeriphLib/src/anl_printf.o ./BSP/StdPeriphLib/src/anl_string.o ./BSP/StdPeriphLib/src/glue.o ./BSP/StdPeriphLib/src/gpio.o ./BSP/StdPeriphLib/src/gpio_spi.o ./BSP/StdPeriphLib/src/interrupt.o ./BSP/StdPeriphLib/src/sd_spi.o ./BSP/StdPeriphLib/src/spi_flash.o ./BSP/StdPeriphLib/src/uart.o  ./BSP/Core/crt.o   -lgcc -Wl,--end-group -o "test1.elf"
+c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/bin/ld.exe: warning: test1.elf has a LOAD segment with RWX permissions
+Finished building target: test1.elf
+ 
+Invoking: GNU RISC-V Cross Create Flash Image
+riscv32-anlogic-elf-objcopy -O binary "test1.elf"  "test1.bin"
+Finished building: test1.bin
+ 
+Invoking: GNU RISC-V Cross Create Memory Initial File
+createmif.sh 32768 0 "test1.bin"
+-- BIN2TCM.exe - Generate Memory Initial File ! --
+Finished building: test1.bin.mif
+ 
+Invoking: GNU RISC-V Cross Print Size
+riscv32-anlogic-elf-size --format=berkeley "test1.elf"
+   text	   data	    bss	    dec	    hex	filename
+  22877	   1260	   3111	  27248	   6a70	test1.elf
+Finished building: test1.siz
+ 

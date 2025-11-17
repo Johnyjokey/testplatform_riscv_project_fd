@@ -1,0 +1,104 @@
+10:39:57 **** Incremental Build of configuration Debug for project test_interrpt ****
+make all 
+Building file: ../src/main.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"src/main.d" -MT"src/main.o" -c -o "src/main.o" "../src/main.c"
+Finished building: ../src/main.c
+ 
+Building file: ../BSP/StdPeriphLib/src/anl_printf.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/anl_printf.d" -MT"BSP/StdPeriphLib/src/anl_printf.o" -c -o "BSP/StdPeriphLib/src/anl_printf.o" "../BSP/StdPeriphLib/src/anl_printf.c"
+Finished building: ../BSP/StdPeriphLib/src/anl_printf.c
+ 
+Building file: ../BSP/StdPeriphLib/src/anl_string.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/anl_string.d" -MT"BSP/StdPeriphLib/src/anl_string.o" -c -o "BSP/StdPeriphLib/src/anl_string.o" "../BSP/StdPeriphLib/src/anl_string.c"
+Finished building: ../BSP/StdPeriphLib/src/anl_string.c
+ 
+Building file: ../BSP/StdPeriphLib/src/glue.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/glue.d" -MT"BSP/StdPeriphLib/src/glue.o" -c -o "BSP/StdPeriphLib/src/glue.o" "../BSP/StdPeriphLib/src/glue.c"
+../BSP/StdPeriphLib/src/glue.c:31:1: warning: no semicolon at end of struct or union
+   31 | };
+      | ^
+../BSP/StdPeriphLib/src/glue.c: In function '_sbrk':
+../BSP/StdPeriphLib/src/glue.c:192:14: warning: assignment to 'caddr_t' {aka 'char *'} from incompatible pointer type 'char **' [-Wincompatible-pointer-types]
+  192 |     heap_ptr = &_heap_start;
+      |              ^
+../BSP/StdPeriphLib/src/glue.c:195:21: warning: comparison of distinct pointer types lacks a cast
+  195 |   if ( (&_heap_end) >= heap_ptr + nbytes) {
+      |                     ^~
+Finished building: ../BSP/StdPeriphLib/src/glue.c
+ 
+Building file: ../BSP/StdPeriphLib/src/interrupt.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/interrupt.d" -MT"BSP/StdPeriphLib/src/interrupt.o" -c -o "BSP/StdPeriphLib/src/interrupt.o" "../BSP/StdPeriphLib/src/interrupt.c"
+../BSP/StdPeriphLib/src/interrupt.c: In function 'irqCallback':
+../BSP/StdPeriphLib/src/interrupt.c:18:9: warning: implicit declaration of function 'SoftISP' [-Wimplicit-function-declaration]
+   18 |         SoftISP();
+      |         ^~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c:20:9: warning: implicit declaration of function 'TimerISP' [-Wimplicit-function-declaration]
+   20 |         TimerISP();
+      |         ^~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c:22:9: warning: implicit declaration of function 'ExternalISP' [-Wimplicit-function-declaration]
+   22 |         ExternalISP();
+      |         ^~~~~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c:24:10: warning: implicit declaration of function 'ExceptionHandler' [-Wimplicit-function-declaration]
+   24 |     else ExceptionHandler((uint32_t *)current_sp);
+      |          ^~~~~~~~~~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c: At top level:
+../BSP/StdPeriphLib/src/interrupt.c:42:6: warning: conflicting types for 'ExceptionHandler'; have 'void(uint32_t *)' {aka 'void(long unsigned int *)'}
+   42 | void ExceptionHandler(uint32_t *current_sp)
+      |      ^~~~~~~~~~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c:24:10: note: previous implicit declaration of 'ExceptionHandler' with type 'void(uint32_t *)' {aka 'void(long unsigned int *)'}
+   24 |     else ExceptionHandler((uint32_t *)current_sp);
+      |          ^~~~~~~~~~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c: In function 'ExceptionHandler':
+../BSP/StdPeriphLib/src/interrupt.c:44:3: warning: implicit declaration of function 'SoS_Handler' [-Wimplicit-function-declaration]
+   44 |   SoS_Handler(current_sp);
+      |   ^~~~~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c: At top level:
+../BSP/StdPeriphLib/src/interrupt.c:49:6: warning: conflicting types for 'SoS_Handler'; have 'void(uint32_t *)' {aka 'void(long unsigned int *)'}
+   49 | void SoS_Handler(uint32_t *current_sp)
+      |      ^~~~~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c:44:3: note: previous implicit declaration of 'SoS_Handler' with type 'void(uint32_t *)' {aka 'void(long unsigned int *)'}
+   44 |   SoS_Handler(current_sp);
+      |   ^~~~~~~~~~~
+../BSP/StdPeriphLib/src/interrupt.c: In function 'SoS_Handler':
+../BSP/StdPeriphLib/src/interrupt.c:56:5: warning: implicit declaration of function 'anl_printf' [-Wimplicit-function-declaration]
+   56 |     anl_printf("Core is DEAD!\r\n");
+      |     ^~~~~~~~~~
+Finished building: ../BSP/StdPeriphLib/src/interrupt.c
+ 
+Building file: ../BSP/StdPeriphLib/src/sd_spi.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/sd_spi.d" -MT"BSP/StdPeriphLib/src/sd_spi.o" -c -o "BSP/StdPeriphLib/src/sd_spi.o" "../BSP/StdPeriphLib/src/sd_spi.c"
+Finished building: ../BSP/StdPeriphLib/src/sd_spi.c
+ 
+Building file: ../BSP/StdPeriphLib/src/spi_flash.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/spi_flash.d" -MT"BSP/StdPeriphLib/src/spi_flash.o" -c -o "BSP/StdPeriphLib/src/spi_flash.o" "../BSP/StdPeriphLib/src/spi_flash.c"
+Finished building: ../BSP/StdPeriphLib/src/spi_flash.c
+ 
+Building file: ../BSP/StdPeriphLib/src/uart.c
+Invoking: GNU RISC-V Cross C Compiler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib" -I"C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\StdPeriphLib\include" -fstrict-volatile-bitfields -MMD -MP -MF"BSP/StdPeriphLib/src/uart.d" -MT"BSP/StdPeriphLib/src/uart.o" -c -o "BSP/StdPeriphLib/src/uart.o" "../BSP/StdPeriphLib/src/uart.c"
+Finished building: ../BSP/StdPeriphLib/src/uart.c
+ 
+Building file: ../BSP/Core/crt.S
+Invoking: GNU RISC-V Cross Assembler
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -x assembler-with-cpp -D__ASSEMBLY__=1 -MMD -MP -MF"BSP/Core/crt.d" -MT"BSP/Core/crt.o" -c -o "BSP/Core/crt.o" "../BSP/Core/crt.S"
+Finished building: ../BSP/Core/crt.S
+ 
+Building target: test_interrpt.elf
+Invoking: GNU RISC-V Cross C Linker
+riscv32-anlogic-elf-gcc -march=rv32imaczicsr_zifencei -mabi=ilp32 -mno-save-restore -O0  -g3 -T "C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\BSP\Core\linker_ahbtcm.ld" -nostartfiles -nostdlib -Wl,-Map,"test_interrpt.map" -ffreestanding -mcmodel=medany -Wl,--start-group  ./src/main.o  ./BSP/StdPeriphLib/src/anl_printf.o ./BSP/StdPeriphLib/src/anl_string.o ./BSP/StdPeriphLib/src/glue.o ./BSP/StdPeriphLib/src/interrupt.o ./BSP/StdPeriphLib/src/sd_spi.o ./BSP/StdPeriphLib/src/spi_flash.o ./BSP/StdPeriphLib/src/uart.o  ./BSP/Core/crt.o   -lgcc -Wl,--end-group -o "test_interrpt.elf"
+c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/bin/ld.exe: warning: test_interrpt.elf has a LOAD segment with RWX permissions
+c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/bin/ld.exe: ./src/main.o: in function `main':
+C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\test_interrpt\Debug/../src/main.c:62: undefined reference to `rand'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:50: test_interrpt.elf] Error 1
+"make all" terminated with exit code 2. Build might be incomplete.
+
+10:40:06 Build Failed. 3 errors, 12 warnings. (took 9s.342ms)
+

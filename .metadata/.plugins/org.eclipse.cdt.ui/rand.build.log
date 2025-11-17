@@ -1,0 +1,26 @@
+14:50:41 **** Incremental Build of configuration Debug for project rand ****
+make all 
+Building target: rand.elf
+Invoking: GNU RISC-V Cross C Linker
+riscv32-anlogic-elf-gcc -march=rv32izicsr_zifencei -mabi=ilp32 -mno-save-restore -Ofast  -g3 -T "C:\Users\Johnyjoky\Desktop\test_platform\fd_v1.1\rand\BSP\Core\linker_ahbtcm.ld" -nostartfiles -Wl,-Map,"rand.map" -ffreestanding -mcmodel=medany -Wl,--start-group  ./src/main.o  ./BSP/StdPeriphLib/src/anl_printf.o ./BSP/StdPeriphLib/src/anl_string.o ./BSP/StdPeriphLib/src/glue.o ./BSP/StdPeriphLib/src/interrupt.o ./BSP/StdPeriphLib/src/sd_spi.o ./BSP/StdPeriphLib/src/spi_flash.o ./BSP/StdPeriphLib/src/uart.o  ./BSP/Core/crt.o   -lgcc -Wl,--end-group -o "rand.elf"
+c:/anlogic/fd_2025.1_sp1/toolchain/gcc/riscv/softcore/bin/../lib/gcc/riscv32-anlogic-elf/12.2.0/../../../../riscv32-anlogic-elf/bin/ld.exe: warning: rand.elf has a LOAD segment with RWX permissions
+Finished building target: rand.elf
+ 
+Invoking: GNU RISC-V Cross Create Flash Image
+riscv32-anlogic-elf-objcopy -O binary "rand.elf"  "rand.bin"
+Finished building: rand.bin
+ 
+Invoking: GNU RISC-V Cross Create Memory Initial File
+createmif.sh 32768 0 "rand.bin"
+-- BIN2TCM.exe - Generate Memory Initial File ! --
+Finished building: rand.bin.mif
+ 
+Invoking: GNU RISC-V Cross Print Size
+riscv32-anlogic-elf-size --format=berkeley "rand.elf"
+   text	   data	    bss	    dec	    hex	filename
+  11091	   1140	   2135	  14366	   381e	rand.elf
+Finished building: rand.siz
+ 
+
+14:50:42 Build Finished. 0 errors, 1 warnings. (took 1s.136ms)
+
